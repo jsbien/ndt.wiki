@@ -1,0 +1,22 @@
+**Projekt badawczy Ministerstwa Nauki i Szkolnictwa Wyższego**
+
+
+Informacja [[http://osf.opi.org.pl|Ośrodka Przetwarzania Informacji]]:
+
+* Konkurs: **36**
+* Numer wniosku: **N N519 384036**
+* Tytuł: **Narzędzia dygitalizacji tekstów na potrzeby badań filologicznych**
+* Kierownik: **[[http://fleksem.klf.uw.edu.pl/~jsbien|Janusz S. Bień]]**
+* Instytucja realizująca: [[http://www.uw.edu.pl|Uniwersytet Warszawski]], 
+  [[http://www.neofilologia.uw.edu.pl|Wydział Neofilologii]], **[[http://www.klf.uw.edu.pl|Katedra Lingwistyki Formalnej]]**
+* Typ projektu: **własny**
+* Dyscyplina naukowa: **Metody Komputerowe w Nauce**
+* Decyzja wydana: **finansowany**
+* Dotacja rekomendowana przez Komisję: **118 700 zł**
+* Dotacja przyznana  przez Ministra: **118 700 zł**
+* Termin rozpoczęcia umowy: **2009-05-13**
+* Termin zakończenia umowy: **2012-05-12** (pierwotnie 2011-11-12)
+
+**[[https://bitbucket.org/jsbien/ndt/downloads/JSB12_NDT.pdf/|Sprawozdanie merytoryczne]]**
+
+**[[wyniki|Wyniki - Results]]**
