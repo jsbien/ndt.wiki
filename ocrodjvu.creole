@@ -1,4 +1,4 @@
-Autorem koncepcji i implementacji jest [[Jakub Wilk|http://jwilk.net/]]
+Autorem koncepcji i implementacji jest [[Jakub Wilk|http://jwilk.net/]].
 
 Prototyp programu został opracowany w ramach [[pracy magisterskiej|http://jwilk.net/legacy/papers/thesis/]]. Dalsze etapy rozwoju programu były finansowane przez projekt.
 
