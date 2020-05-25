@@ -13,16 +13,14 @@ Prezentacja wybranych wyników (slajdy i nagranie) - Presentation of selected re
 * [[https://sas.elluminate.com/site/external/playback/artifact?psid=2012-10-03.1613.D.EACBAF1295BF570E4ADA4006707E03.vcr&aid=69278]]
 
 Dostępne wyniki - results available:
-<<toc >> 
 
 = Poliqarp for DjVu (serwer korpusów DjVu - a server for DjVu corpora) =
 == Źródła  - source ==
-* [[https://bitbucket.org/jwilk/marasca-wbl]] 
+* [[https://github.com/jsbien/jwilk-marasca-wbl]] 
 == Przykładowe zastosowania - examples of applications ==
 * [[http://szukajwslownikach.uw.edu.pl/]] 
-* [[LindeOVA| Drugie wydanie słownika Lindego z informacją o fontach - Linde's dictionary second edition with font information]] 
 == Publikacje i prezentacje (wybór) - papers and presentations (a selection) ==
-* [[https://www.ceeol.com/search/article-detail?id=100302|Bień, Janusz S. (2012) Skanowane teksty jako korpusy. Prace Filologiczne, LXIII. pp. 25-36. ISSN 0138-0567]]
+* [[Bień, Janusz S. (2012) Skanowane teksty jako korpusy. Prace Filologiczne, LXIII. pp. 25-36. ISSN 0138-0567|https://www.ceeol.com/search/article-detail?id=100302]]
 * [[http://dx.doi.org/10.1007/978-3-642-23160-5_1|Bień, Janusz S. (2011) Efficient search in hidden text of large DjVu documents. In: Advanced Language Technologies for Digital Libraries. Lecture Notes in Computer Science (Theoretical Computer Science and General Issues) (6699). Springer, pp. 1-14. ISBN 978-3-642-23159-9]]
 * [[https://www.slideshare.net/jsbien/scanned-texts-as-corpora-a-case-study|Bień, Janusz S. (2010) Scanned texts as corpora - a case study. In: SLAVICORP. CORPORA OF SLAVIC LANGUAGES, 22-23 November 2010, University of Warsaw.]] 
 * [[https://www.ceeol.com/search/article-detail?id=140423|Bień, Janusz S. (2009) Facilitating access to digitalized dictionaries in DjVu format. Studia Kognitywne - Études Cognitives, 9. pp. 161-170. ISSN 1641-9758]]
