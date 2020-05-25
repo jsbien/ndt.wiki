@@ -70,7 +70,7 @@ Dostępne wyniki - results available:
 === Źródła i dokumentacja - source and documentation ===
 * [[didjvu|http://jwilk.net/software/didjvu]]
 ===  Demonstracja - a demo (Open Virtual Appliance) ===
-* [[Debian sid|https://clarin-pl.eu/dspace/handle/11321/469/]] - didjvu 0.2.3
+* [[Debian sid (wheezy)|https://clarin-pl.eu/dspace/handle/11321/469/]] - didjvu 0.2.3
 == PDF/A Utilities ==
 === Źródła i dokumentacja - source and documentation ===
 * [[pdfa2hocr (PDF/A Utilities)|pdfautil]]
