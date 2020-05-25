@@ -1,10 +1,11 @@
-=== [[z_djview4p|Zrzuty ekranu]] ===
+=== [[Zrzuty ekranu|z_djview4p]] ===
 
 === Instalacja ===
 
 * GNU/Linux: 
   
-  Jest dostępny pakiet dla Debian wheezy: [[https://bitbucket.org/mrudolf/djview-poliqarp/downloads/djview4poliqarp_4.7-1_i386.deb|djview4poliqarp]].
+  Jest dostępny pakiet dla aktualnej stabilnej dystrybucji Debiana:
+  [[djview4poliqarp|https://bitbucket.org/mrudolf/djview-poliqarp/downloads/]].
 
 Kompilacja ze źródeł: po zainstalowaniu zależności należy wykonać komendę 
 
@@ -16,14 +17,12 @@ dpkg-buildpackage -b -rfakeroot
 
 === Pomoc ===
 
-Częściowo nieaktualna:
-Partially obsolete:
 
-* [[doc/djview4poliqarp_pl.html|Wersja polska]]
+Podręcznik podstawowych funkcji:
+A user manual covering only the basic function (in Polish):
 
-* [[doc/djview4poliqarp_en.html|Wersja angielska]]
+[[doc/djview4poliqarp_pl.pdf]]
 
-Aktualny podręcznik użytkownika w niniejszym repozytorium.
-A user manual in Polish available in this repository.
-
-[[https://bitbucket.org/jsbien/ndt/downloads/djview4poliqarp_pl.pdf]]
+Najnowsze funkcje:
+The most recent features:
+[[Janusz S. Bień (2018):Elektroniczne indeksy leksykograficzne i djview4poliqarp|https://www.slideshare.net/jsbien/jsb-i-linde181001ipi-117452985]]
