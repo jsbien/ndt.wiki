@@ -30,11 +30,11 @@
 
 {{img/djview4p-ctrl-alt.png|djview4p-ctrl-alt.png}}
 
-== djview4poliqarp - prototyp: osobny panel z tekstem ukrytym ---[[http://www.trojina.si/elex2011/elex2011_proceedings.pdf|Bilińska, Joanna A. (2011)]] ==
+== djview4poliqarp - prototyp: osobny panel z tekstem ukrytym ---[[Bilińska, Joanna A. (2011)|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]] ==
 
 {{img/12_djview2hiddentext.jpg|Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
 
-== djview (4poliqarp - prototyp): menu podręczne --- [[http://www.trojina.si/elex2011/elex2011_proceedings.pdf|Bilińska, Joanna A. (2011)]] ==
+== djview (4poliqarp - prototyp): menu podręczne --- [[Bilińska, Joanna A. (2011)|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]] ==
 
 {{img/13_djview3copyurl.jpg|Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
 
