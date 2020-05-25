@@ -1,13 +1,13 @@
 === Instalacja  serwera i korpusów ===
 
-* [[doc/instrukcja.pdf|Skrypty korpusowe - instrukcja (T. Olejniczak, K. Szafran)]]
+* [[Skrypty korpusowe - instrukcja (T. Olejniczak, K. Szafran)|doc/instrukcja.pdf]]
 
-* [[doc/Korpusy.pdf|Uwagi o tworzeniu korpusów (K. Szafran)]]
+* [[Uwagi o tworzeniu korpusów (K. Szafran)|doc/Korpusy.pdf]]
 
 === Dokumentacja użytkowa  ===
 
-[[z_p4djvu|Zrzuty ekranu]] z komentarzami
+[[Zrzuty ekranu|z_p4djvu]] z komentarzami
 
-Istnieje możliwość zdalnego użycia Poliqarp GUI do korpusów Poliqarp for DjVu: [[pgui|instrukcja]].
+Istnieje możliwość zdalnego użycia Poliqarp GUI do korpusów Poliqarp for DjVu: [[instrukcja|pgu|]].
 
 Dokumentacja Poliqarp GUI z uwzględnieniem funkcji statystycznych: [[http://eprints.wbl.klf.uw.edu.pl/56/]]
