@@ -1,4 +1,4 @@
-=== [[z_djv4s|Zrzuty ekranu]] ===
+=== [[Zrzuty ekranu|z_djv4s|]] ===
 
 === Instalacja ===
 
@@ -7,6 +7,10 @@
 Kompilacja ze źródeł: po zainstalowaniu zależności należy wykonać komendę 
 
 dpkg-buildpackage -b -rfakeroot
+
+Aktualnie występują jednak [[problemy z
+kompilacją|https://bitbucket.org/mrudolf/djview-shapes/issues/11/djview-shapes-symbol-lookup-error-djview]]
+--- konieczne jest odpowiednie zmodyfikowanie kodu.
 
 * MS Windows
  
