@@ -25,9 +25,9 @@ Dostępne wyniki - results available:
 * [[Bień, Janusz S. (2010) Scanned texts as corpora - a case study. In: SLAVICORP. CORPORA OF SLAVIC LANGUAGES, 22-23 November 2010, University of Warsaw.|https://www.slideshare.net/jsbien/scanned-texts-as-corpora-a-case-study]] 
 * [[Bień, Janusz S. (2009) Facilitating access to digitalized dictionaries in DjVu format. Studia Kognitywne - Études Cognitives, 9. pp. 161-170. ISSN 1641-9758|https://www.ceeol.com/search/article-detail?id=140423]]
 * [[Bilińska, Joanna A. (2011) Describing Linde’s Dictionary of Polish for Digitalisation Purposes. In: Electronic lexicography in the 21st century: new applications for new users (eLex 2011). Trojina, Institute for Applied Slovene Studies, pp. 43-51. ISBN 978-961-92983-3-6|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]]
-* [[https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008]]
+* [[Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies | Études Cognitives (14). pp. 75-84. ISSN 2080-7147|https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008]]
 == Dokumentacja - documentation ==
-* [[d_p4djvu|Dokumentacja - documentation]]
+* [[Dokumentacja - documentation|d_p4djvu]]
 * Dokumentacja techniczna - technical documentation
 ** [[https://bitbucket.org/jsbien/poliqarp-for-djvu-documentation-fork/downloads/Poliqarp4DjVu.pdf| English language technical documentation]]
 ** [[https://bitbucket.org/r_moszczynski/poliqarp-for-djvu-documentation| The source of English language technical documentation]]
