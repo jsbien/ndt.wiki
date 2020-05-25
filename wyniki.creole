@@ -25,21 +25,21 @@ Dostępne wyniki - results available:
 * [[Bień, Janusz S. (2010) Scanned texts as corpora - a case study. In: SLAVICORP. CORPORA OF SLAVIC LANGUAGES, 22-23 November 2010, University of Warsaw.|https://www.slideshare.net/jsbien/scanned-texts-as-corpora-a-case-study]] 
 * [[Bień, Janusz S. (2009) Facilitating access to digitalized dictionaries in DjVu format. Studia Kognitywne - Études Cognitives, 9. pp. 161-170. ISSN 1641-9758|https://www.ceeol.com/search/article-detail?id=140423]]
 * [[Bilińska, Joanna A. (2011) Describing Linde’s Dictionary of Polish for Digitalisation Purposes. In: Electronic lexicography in the 21st century: new applications for new users (eLex 2011). Trojina, Institute for Applied Slovene Studies, pp. 43-51. ISBN 978-961-92983-3-6|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]]
-* [[Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies | Études Cognitives (14). pp. 75-84. ISSN 2080-7147|https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008]]
+* [[Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies -  Études Cognitives (14). pp. 75-84. ISSN 2080-7147|https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008]]
 == Dokumentacja - documentation ==
 * [[Dokumentacja - documentation|d_p4djvu]]
 * Dokumentacja techniczna - technical documentation
-** [[https://bitbucket.org/jsbien/poliqarp-for-djvu-documentation-fork/downloads/Poliqarp4DjVu.pdf| English language technical documentation]]
-** [[https://bitbucket.org/r_moszczynski/poliqarp-for-djvu-documentation| The source of English language technical documentation]]
-** [[https://bitbucket.org/mrudolf/generate-corpus|Skrypt wspomagający tworzenie corpusów]]
+** [[English language technical documentation|https://bitbucket.org/jsbien/poliqarp-for-djvu-documentation-fork/downloads/Poliqarp4DjVu.pdf]]
+** [[https://bitbucket.org/r_moszczynski/poliqarp-for-djvu-documentation]]
+** [[Skrypt wspomagający tworzenie corpusów|https://bitbucket.org/mrudolf/generate-corpus]]
 == Demonstracja - a demo (Open Virtual Appliance)
 * [[https://clarin-pl.eu/dspace/handle/11321/468]]
 = DjView for Poliqarp (zdalny klient graficzny serwera Poliqarp for DjVu - remote graphical client for Poliqarp for Djvu) =
 == Źródła i binaria ==
 * [[https://bitbucket.org/mrudolf/djview-poliqarp]] 
 == Publikacje (przykładowe zastosowania) - publications (examples of applications) ==
-* [[https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008|Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies | Études Cognitives (14). pp. 75-84. ISSN 2080-7147]]
-* [[http://textualheritage.org/content/view/422/188/lang,russian|Bilińska, Joanna A. (2012) Составление перечня сокращенных названий языков в рамках проекта дигитализации «Словаря польского языка» С.Б.Линде. In: Информационные технологии и письменное наследие. El'Manuscript-2012. IV научная конференция. Петрозаводский государственный университет, Ижевский государственный технический университет, Petrozawodsk, Iżewsk, pp. 34-43. ISBN 978-5-8021-1402-5]]
+* [[Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies - Études Cognitives (14). pp. 75-84. ISSN 2080-7147|https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008]]
+* [[Bilińska, Joanna A. (2012) Составление перечня сокращенных названий языков в рамках проекта дигитализации «Словаря польского языка» С.Б.Линде. In: Информационные технологии и письменное наследие. El'Manuscript-2012. IV научная конференция. Петрозаводский государственный университет, Ижевский государственный технический университет, Petrozawodsk, Iżewsk, pp. 34-43. ISBN 978-5-8021-1402-5|http://textualheritage.org/content/view/422/188/lang,russian]]
 == Dokumentacja - documentation ==
 * [[d_djview4p|Dokumentacja - documentation]]
 == Demonstracja - a demo (Open Virtual Appliance) ==
@@ -55,7 +55,7 @@ Dostępne wyniki - results available:
 == Źródła - source ==
 * [[https://bitbucket.org/tomek87/maleks]]
 == Publikacje - publications ==
-* [[https://www.ceeol.com/search/article-detail?id=4783|Bień, Janusz S. (2013) Dygitalizacja kartotek słownikowych. Prace Filologiczne, LXIV. pp. 25-34. ISSN 0138-0567]]
+* [[Bień, Janusz S. (2013) Dygitalizacja kartotek słownikowych. Prace Filologiczne, LXIV. pp. 25-34. ISSN 0138-0567|https://www.ceeol.com/search/article-detail?id=4783]]
 == Dokumentacja - documentation ==
 * [[d_maleks|Dokumentacja - documentation]]
 == Demonstracja - a demo (Open Virtual Appliance) ==
@@ -73,27 +73,26 @@ Dostępne wyniki - results available:
 * [[https://clarin-pl.eu/dspace/handle/11321/469/|Debian sid]] - didjvu 0.2.3
 == PDF/A Utilities ==
 === Źródła i dokumentacja - source and documentation ===
-* [[pdfautil|pdfa2hocr (PDF/A Utilities)]]
-* [[FSCB|hOCR -> XCES]]
+* [[pdfa2hocr (PDF/A Utilities)|pdfautil]]
+* [[hOCR -> XCES|FSCB]]
 = Optyczne rozpoznawanie znaków w dokumentach DjVu - OCR in DjVu documents
 == ocrodjvu ==
 === Źródła i dokumentacja - source and documentation ===
 * [[ocrodjvu|ocrodjvu]]
 ===  Demonstracja - a demo (Open Virtual Appliance) ===
-* [[http://fleksem.klf.uw.edu.pl/ndt/squeeze4ocropus/|Debian squeeze]] - ocrodjvu 0.4.6 (ocropus 0.3.1)
-* [[https://clarin-pl.eu/dspace/handle/11321/469/|Debian sid]] - ocrodjvu 0.7.10 (tesseract 3.0.2, cuneiform 1.1.0, gocr 0.49, ocrad 0.22)
+* [[Debian squeeze|http://fleksem.klf.uw.edu.pl/ndt/squeeze4ocropus/]] - ocrodjvu 0.4.6 (ocropus 0.3.1)
+* [[Debian sid (wheezy)|https://clarin-pl.eu/dspace/handle/11321/469/]] - ocrodjvu 0.7.10 (tesseract 3.0.2, cuneiform 1.1.0, gocr 0.49, ocrad 0.22)
 = Edycja dokumentów DjVu - a DjVu document editor
 == djvusmooth ==
 === Źródła i dokumentacja - source and documentation ===
-*  [[http://jwilk.net/software/djvusmooth|djvusmooth]]
+*  [[djvusmooth|http://jwilk.net/software/djvusmooth]]
 === Demonstracja - a demo (Open Virtual Appliance) ===
-* [[http://fleksem.klf.uw.edu.pl/ndt/squeeze4ocropus/|Debian squeeze]] - djvusmooth 0.2.7
-* [[https://clarin-pl.eu/dspace/handle/11321/469|Debian sid]] - djvusmooth 0.2.11
+* [[Debian sid (wheezy)|https://clarin-pl.eu/dspace/handle/11321/469]] - djvusmooth 0.2.11
 = Ekstrakcja i etykietowanie kształtów znaków - shape extraction and labelling
 == Źródła - source
 * [[https://bitbucket.org/piotr_sikora/djvulibre-shape-tools]]
 * [[https://bitbucket.org/piotr_sikora/moredjvushapetools]]
 == Dokumentacja - documentation ==
-* [[d_shapes|Dokumentacja - documentation]]
+* [[Dokumentacja - documentation|d_shapes]]
 = Programy pomocnicze - utilities
-* [[http://jwilk.net/software/scanhelper|scanhelper]]
+* [[scanhelper|http://jwilk.net/software/scanhelper]]
