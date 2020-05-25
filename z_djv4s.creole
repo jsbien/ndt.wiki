@@ -1,3 +1,3 @@
 ==  Wystąpienia kształtów podobnych do litery C
 
-{{img/djview4shapes.png|graphical.png}}
+{{img/djview4shapes.png|djview4shapes.png}}
