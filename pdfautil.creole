@@ -1,3 +1,3 @@
-**PDF/A Utilities** autorstwa **Tomasza Olejniczaka** nie były finansowane przez projekt, ale były przez niego inspirowane i wykorzystywane przy testowaniu Poliqarp for DjVu.
+PDF/A Utilities autorstwa Tomasza Olejniczaka nie były finansowane przez projekt, ale były przez niego inspirowane i wykorzystywane przy testowaniu Poliqarp for DjVu.
 
-Programy te zostały przygotowane w ramach  [[https://bitbucket.org/jsbien/pdfautils-fork/downloads/mgr_to236111.pdf|pracy  magisterskiej]] i są obecnie dostępne na licencji GNU GPL: [[https://bitbucket.org/tomek87/pdfautils]].
+Programy te zostały przygotowane w ramach  [[pracy  magisterskiej|doc/mgr_to236111.pdf]] i są obecnie dostępne na licencji GNU GPL: [[https://github.com/jsbien/tolejniczak-pdfautils]].
