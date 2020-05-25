@@ -50,7 +50,7 @@ Dostępne wyniki - results available:
 == Dokumentacja - documentation ==
 * [[Dokumentacja - documentation|d_djv4s]]
 == Demonstracja - a demo (Open Virtual Appliance) ==
-* [[|Debian sid (wheezy)|https://clarin-pl.eu/dspace/handle/11321/469]] - djview4shapes 0.60
+* [[Debian sid (wheezy)|https://clarin-pl.eu/dspace/handle/11321/469]] - djview4shapes 0.60
 = Przeglądarka materiałów leksykograficznych - a lexicographical browser =
 == Źródła - source ==
 * [[https://bitbucket.org/tomek87/maleks]]
