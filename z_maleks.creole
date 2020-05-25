@@ -1,0 +1,7 @@
+==  Wywołanie przeglądarki
+
+{{img/wheezy4maleks.png|djview4shapes.png}}
+
+==  Podpowiedzi w trakcie indeksowania okazjonalnego - wyniki OCR (niestety niskiej jakości) i nomenklatura
+
+{{img/wheezy4maleks1.png|djview4shapes1.png}}

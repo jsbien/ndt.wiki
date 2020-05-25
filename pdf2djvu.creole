@@ -1,0 +1,7 @@
+Autorem koncepcji i implementacji jest [[http://jwilk.net/|Jakub Wilk]]
+
+Prototyp programu został opracowany w ramach [[http://jwilk.net/legacy/papers/thesis/|pracy magisterskiej]]. Dalsze etapy rozwoju programu były finansowane przez projekt.
+
+Strona domowa programu to [[http://jwilk.net/software/pdf2djvu]].
+
+Demonstracja: Maszyna wirtualna squeeze4ocropus z wersją 0.7.4. nie jest już udostępniana ze względu na wartość czysto historyczną.

@@ -1,0 +1,101 @@
+Wyniki projektu/The results of the project 
+
+ **Narzędzia dygitalizacji tekstów na potrzeby badań filologicznych** 
+
+ **Digitization tools for philological research** 
+
+Pomimo zakończenia projektu niektóre programy są dalej rozwijane. Witryna jest uaktualniana tylko sporadycznie (ostatnie częściowe uaktualnienie 25.05.2018).
+
+Despite the end of the grant some programs are still maintained and developed, but the present site is only occasionally updated (last partial update on 25.05.2018)
+
+Prezentacja wybranych wyników (slajdy i nagranie) - Presentation of selected results (slides and recording): Bień, Janusz S. (2012) Scanned publications in digital libraries: new Open Source DjVu tools. In: the Library 2.012 worldwide virtual conference, October 3 - 5, 2012, Internet.
+* [[https://www.slideshare.net/jsbien/canned-publications-in-digital-libraries-new-open-source-djvu-tools]]
+* [[https://sas.elluminate.com/site/external/playback/artifact?psid=2012-10-03.1613.D.EACBAF1295BF570E4ADA4006707E03.vcr&aid=69278]]
+
+Dostępne wyniki - results available:
+<<toc >> 
+
+= Poliqarp for DjVu (serwer korpusów DjVu - a server for DjVu corpora) =
+== Źródła  - source ==
+* [[https://bitbucket.org/jwilk/marasca-wbl]] 
+== Przykładowe zastosowania - examples of applications ==
+* [[http://szukajwslownikach.uw.edu.pl/]] 
+* [[LindeOVA| Drugie wydanie słownika Lindego z informacją o fontach - Linde's dictionary second edition with font information]] 
+== Publikacje i prezentacje (wybór) - papers and presentations (a selection) ==
+* [[https://www.ceeol.com/search/article-detail?id=100302|Bień, Janusz S. (2012) Skanowane teksty jako korpusy. Prace Filologiczne, LXIII. pp. 25-36. ISSN 0138-0567]]
+* [[http://dx.doi.org/10.1007/978-3-642-23160-5_1|Bień, Janusz S. (2011) Efficient search in hidden text of large DjVu documents. In: Advanced Language Technologies for Digital Libraries. Lecture Notes in Computer Science (Theoretical Computer Science and General Issues) (6699). Springer, pp. 1-14. ISBN 978-3-642-23159-9]]
+* [[https://www.slideshare.net/jsbien/scanned-texts-as-corpora-a-case-study|Bień, Janusz S. (2010) Scanned texts as corpora - a case study. In: SLAVICORP. CORPORA OF SLAVIC LANGUAGES, 22-23 November 2010, University of Warsaw.]] 
+* [[https://www.ceeol.com/search/article-detail?id=140423|Bień, Janusz S. (2009) Facilitating access to digitalized dictionaries in DjVu format. Studia Kognitywne - Études Cognitives, 9. pp. 161-170. ISSN 1641-9758]]
+* [[http://www.trojina.si/elex2011/elex2011_proceedings.pdf|Bilińska, Joanna A. (2011) Describing Linde’s Dictionary of Polish for Digitalisation Purposes. In: Electronic lexicography in the 21st century: new applications for new users (eLex 2011). Trojina, Institute for Applied Slovene Studies, pp. 43-51. ISBN 978-961-92983-3-6]]
+* [[https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008|Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies | Études Cognitives (14). pp. 75-84. ISSN 2080-7147]]
+== Dokumentacja - documentation ==
+* [[d_p4djvu|Dokumentacja - documentation]]
+* Dokumentacja techniczna - technical documentation
+** [[https://bitbucket.org/jsbien/poliqarp-for-djvu-documentation-fork/downloads/Poliqarp4DjVu.pdf| English language technical documentation]]
+** [[https://bitbucket.org/r_moszczynski/poliqarp-for-djvu-documentation| The source of English language technical documentation]]
+** [[https://bitbucket.org/mrudolf/generate-corpus|Skrypt wspomagający tworzenie corpusów]]
+== Demonstracja - a demo (Open Virtual Appliance)
+* [[https://clarin-pl.eu/dspace/handle/11321/468]]
+= DjView for Poliqarp (zdalny klient graficzny serwera Poliqarp for DjVu - remote graphical client for Poliqarp for Djvu) =
+== Źródła i binaria ==
+* [[https://bitbucket.org/mrudolf/djview-poliqarp]] 
+== Publikacje (przykładowe zastosowania) - publications (examples of applications) ==
+* [[https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008|Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies | Études Cognitives (14). pp. 75-84. ISSN 2080-7147]]
+* [[http://textualheritage.org/content/view/422/188/lang,russian|Bilińska, Joanna A. (2012) Составление перечня сокращенных названий языков в рамках проекта дигитализации «Словаря польского языка» С.Б.Линде. In: Информационные технологии и письменное наследие. El'Manuscript-2012. IV научная конференция. Петрозаводский государственный университет, Ижевский государственный технический университет, Petrozawodsk, Iżewsk, pp. 34-43. ISBN 978-5-8021-1402-5]]
+== Dokumentacja - documentation ==
+* [[d_djview4p|Dokumentacja - documentation]]
+== Demonstracja - a demo (Open Virtual Appliance) ==
+* [[https://clarin-pl.eu/dspace/handle/11321/468]]
+= DjView for shapes (przeglądarka kształtów znaków - a shape browser) =
+== Źródła, przykładowe pakiety (docelowo Debian i Ubuntu, instalator dla MS Windows) - source,sample packages ==
+* [[https://bitbucket.org/mrudolf/djview-shapes]] 
+== Dokumentacja - documentation ==
+* [[d_djv4s|Dokumentacja - documentation]]
+== Demonstracja - a demo (Open Virtual Appliance) ==
+* [[https://clarin-pl.eu/dspace/handle/11321/469|Debian sid]] - djview4shapes 0.60
+= Przeglądarka materiałów leksykograficznych - a lexicographical browser =
+== Źródła - source ==
+* [[https://bitbucket.org/tomek87/maleks]]
+== Publikacje - publications ==
+* [[https://www.ceeol.com/search/article-detail?id=4783|Bień, Janusz S. (2013) Dygitalizacja kartotek słownikowych. Prace Filologiczne, LXIV. pp. 25-34. ISSN 0138-0567]]
+== Dokumentacja - documentation ==
+* [[d_maleks|Dokumentacja - documentation]]
+== Demonstracja - a demo (Open Virtual Appliance) ==
+* [[https://clarin-pl.eu/dspace/handle/11321/475]]
+= Konwertery - converters =
+== pdf2djvu ==
+=== Źródła i dokumentacja - source and documentation ===
+* [[pdf2djvu|pdf2djvu]]
+=== Demonstracja - a demo (Open Virtual Appliance) ===
+* [[https://clarin-pl.eu/dspace/handle/11321/469|Debian sid]] - pdf2djvu 0.7.12
+== didjvu ==
+=== Źródła i dokumentacja - source and documentation ===
+* [[http://jwilk.net/software/didjvu|didjvu]]
+===  Demonstracja - a demo (Open Virtual Appliance) ===
+* [[https://clarin-pl.eu/dspace/handle/11321/469/|Debian sid]] - didjvu 0.2.3
+== PDF/A Utilities ==
+=== Źródła i dokumentacja - source and documentation ===
+* [[pdfautil|pdfa2hocr (PDF/A Utilities)]]
+* [[FSCB|hOCR -> XCES]]
+= Optyczne rozpoznawanie znaków w dokumentach DjVu - OCR in DjVu documents
+== ocrodjvu ==
+=== Źródła i dokumentacja - source and documentation ===
+* [[ocrodjvu|ocrodjvu]]
+===  Demonstracja - a demo (Open Virtual Appliance) ===
+* [[http://fleksem.klf.uw.edu.pl/ndt/squeeze4ocropus/|Debian squeeze]] - ocrodjvu 0.4.6 (ocropus 0.3.1)
+* [[https://clarin-pl.eu/dspace/handle/11321/469/|Debian sid]] - ocrodjvu 0.7.10 (tesseract 3.0.2, cuneiform 1.1.0, gocr 0.49, ocrad 0.22)
+= Edycja dokumentów DjVu - a DjVu document editor
+== djvusmooth ==
+=== Źródła i dokumentacja - source and documentation ===
+*  [[http://jwilk.net/software/djvusmooth|djvusmooth]]
+=== Demonstracja - a demo (Open Virtual Appliance) ===
+* [[http://fleksem.klf.uw.edu.pl/ndt/squeeze4ocropus/|Debian squeeze]] - djvusmooth 0.2.7
+* [[https://clarin-pl.eu/dspace/handle/11321/469|Debian sid]] - djvusmooth 0.2.11
+= Ekstrakcja i etykietowanie kształtów znaków - shape extraction and labelling
+== Źródła - source
+* [[https://bitbucket.org/piotr_sikora/djvulibre-shape-tools]]
+* [[https://bitbucket.org/piotr_sikora/moredjvushapetools]]
+== Dokumentacja - documentation ==
+* [[d_shapes|Dokumentacja - documentation]]
+= Programy pomocnicze - utilities
+* [[http://jwilk.net/software/scanhelper|scanhelper]]

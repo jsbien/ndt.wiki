@@ -1,0 +1,64 @@
+== djview4poliqarp: pomoc
+
+{{img/ubuntu4poliqarp.png|ubuntu4poliqarp.png}}
+
+== djview4poliqarp: graficzna postać wyników.
+
+{{img/graphical.png|graphical.png}}
+
+== djview4poliqarp: tekstowa postać wyników.
+
+{{img/textual.png|textual.png}}
+
+== djview4poliqarp: graficzny kontekst trafienia.
+
+{{img/context.png|context.png}}
+
+== djview4poliqarp: szczegóły  trafienia.
+
+{{img/details.png|details.png}}
+
+== djview4poliqarp: tekstowy kontekst i metadane trafienia.
+
+{{img/meta.png|meta.png}}
+
+== djview4poliqarp: zmiana parametrów serwera.
+
+{{img/settings.png|settings.png}}
+
+== djview4poliqarp - prototyp: Ctr-Alt zmienia kształt kursora, kliknięcie uruchamia dodatkowe funkcje, niedostępne w djview4. ==
+
+{{img/djview4p-ctrl-alt.png|djview4p-ctrl-alt.png}}
+
+== djview4poliqarp - prototyp: osobny panel z tekstem ukrytym ---[[http://www.trojina.si/elex2011/elex2011_proceedings.pdf|Bilińska, Joanna A. (2011)]] ==
+
+{{img/12_djview2hiddentext.jpg|Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
+
+== djview (4poliqarp - prototyp): menu podręczne --- [[http://www.trojina.si/elex2011/elex2011_proceedings.pdf|Bilińska, Joanna A. (2011)]] ==
+
+{{img/13_djview3copyurl.jpg|Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
+
+== Informacja historyczna - djview (4poliqarp - prototyp nierozwijany): Ctrl-Alt --- lupa
+
+{{img/lupa.png|lupa}}
+
+== Informacja historyczna - djview (4poliqarp - prototyp  nierozwijany): przykład konspektu
+
+{{img/konspekt.png|konspekt}}
+
+== Informacja historyczna - djview4poliqarp - prototyp nierozwijany: przykład nakładających się kształtów ==
+
+{{img/2shapes.png|2shapes.png}}
+
+== Informacja historyczna - djview4poliqarp - prototyp nierozwijany: wyświetlanie wybranej hierarchii kształtów ==
+
+{{img/shapes.png|shapes.png}}
+
+== Informacja historyczna - djview4poliqarp - prototyp nierozwijany: informacja o kształcie ==
+
+{{img/info.png|info.png}}
+
+== Informacja historyczna - djview4poliqarp - prototyp nierozwijany: eksport kształtu lub informacji o nim ==
+
+{{img/exporting.png|exporting.png}}
+

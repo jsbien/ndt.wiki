@@ -1,0 +1,5 @@
+Autorem koncepcji i implementacji jest [[http://jwilk.net/|Jakub Wilk]]
+
+Prototyp programu został opracowany w ramach [[http://bc.klf.uw.edu.pl/28/|pracy magisterskiej]]. Dalsze etapy rozwoju programu były finansowane przez projekt.
+
+Strona domowa programu to [[http://jwilk.net/software/ocrodjvu]].

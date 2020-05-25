@@ -1,0 +1,29 @@
+=== [[z_djview4p|Zrzuty ekranu]] ===
+
+=== Instalacja ===
+
+* GNU/Linux: 
+  
+  Jest dostępny pakiet dla Debian wheezy: [[https://bitbucket.org/mrudolf/djview-poliqarp/downloads/djview4poliqarp_4.7-1_i386.deb|djview4poliqarp]].
+
+Kompilacja ze źródeł: po zainstalowaniu zależności należy wykonać komendę 
+
+dpkg-buildpackage -b -rfakeroot
+
+* MS Windows
+ 
+  Aktualna wersja nie wymaga instalacji
+
+=== Pomoc ===
+
+Częściowo nieaktualna:
+Partially obsolete:
+
+* [[doc/djview4poliqarp_pl.html|Wersja polska]]
+
+* [[doc/djview4poliqarp_en.html|Wersja angielska]]
+
+Aktualny podręcznik użytkownika w niniejszym repozytorium.
+A user manual in Polish available in this repository.
+
+[[https://bitbucket.org/jsbien/ndt/downloads/djview4poliqarp_pl.pdf]]

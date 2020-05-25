@@ -1,0 +1,4 @@
+Program nie był finansowany przez grant, ale był wykorzystany do tworzenia testowych korpusów:
+https://github.com/mzajac/FSCB
+
+Obecnie istnieje alternatywny program hocr-corpus wchodzący w skład [[https://bitbucket.org/jwilk/marasca-wbl|marasca-wbl]].

@@ -1,0 +1,35 @@
+= 1. Przykład wykorzystania klas równoważności i metadanych --- //Słownik polszczyzny XVI wieku// (http://bc.klf.uw.edu.pl/201/): =
+
+{{http://bc.klf.uw.edu.pl/201/5/1.jpg|Skanowane teksty jako korpusy 1 }}
+
+= 2. Przykład kwerendy wyszukującej skrót z kropką --- //Słownik Lindego//, konkordancje graficzne (http://bc.klf.uw.edu.pl/201/): =
+
+{{http://bc.klf.uw.edu.pl/201/4/new2.jpg|Skanowane teksty jako korpusy 2}}
+
+= 3. Przykład kwerendy wykorzystującej "metaznak wykluczający" --- //Słownik Lindego//, konkordancje graficzne (http://bc.klf.uw.edu.pl/201/): =
+
+{{http://bc.klf.uw.edu.pl/201/3/new3.jpg|Skanowane teksty jako korpusy 3}}
+
+= 4. Przykład kontekstu trafienia, liczne błędy OCR --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/201/): =
+
+{{http://bc.klf.uw.edu.pl/201/2/new4.jpg|Skanowane teksty jako korpusy 4}}
+
+= 5. Przykład koniunkcji atrybutów, "ogranicznika" i "metaznaku kodowego" --- //Słownik polszczyzny XVI wieku// (http://bc.klf.uw.edu.pl/201/): =
+
+{{http://bc.klf.uw.edu.pl/201/1/5.jpg|Skanowane teksty jako korpusy 5}}
+
+= 6. Przykład prostej kwerendy --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/240/): =
+
+{{img/04_browser.jpg| Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
+
+= 7. Przykład kwerendy ograniczonej do wskazanej sekcji dokumentu --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/240/): =
+
+{{img/07_within.jpg| Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
+
+= 8. Przykład korpusu z informacjami o fontach --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/240/): =
+
+{{img/14_tagi.jpg| Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
+
+= 9. Przykład zastosowania wyrażenia regularnego do wartości atrybutu --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/240/): =
+
+{{img/15_font_size.jpg| Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}

@@ -1,0 +1,52 @@
+== Przeglądarko-etykieciarka: nieopisane drzewo kształtów
+
+{{img/e1_01.png|e1_01.png}}
+
+== Przeglądarko-etykieciarka: wprowadzenie opisu głównego kształtu (litera u)
+
+{{img/e1_02.png|e1_02.png}}
+
+== Przeglądarko-etykieciarka: zatwierdzenie opisu głównego kształtu
+
+{{img/e1_03.png|e1_03.png}}
+
+== Przeglądarko-etykieciarka: wycinanie poddrzewa z niewłaściwymi kształtami (litery n)
+
+{{img/e1_04.png|e1_04.png}}
+
+== Przeglądarko-etykieciarka: wynik wycinania poddrzewa z niewłaściwymi kształtami
+
+{{img/e1_05.png|e1_05.png}}
+
+== Przeglądarko-etykieciarka: wycinanie pojedynczego niewłaściwego kształtu (litera n)
+
+{{img/e1_06.png|e1_06.png}}
+
+== Przeglądarko-etykieciarka: wynik wycinania pojedynczego niewłaściwego kształtu, zaznaczony kolejny niewłaściwy kształt (litera a)
+
+{{img/e2_07.png|e2_07.png}}
+
+== Przeglądarko-etykieciarka: wycinanie pojedynczego niewłaściwego kształtu (litera a)
+
+{{img/e2_08.png|e2_08.png}}
+
+== Przeglądarko-etykieciarka: wynik wycinania pojedynczego niewłaściwego kształtu
+
+{{img/e2_09.png|e2_09.png}}
+
+== Przeglądarko-etykieciarka: wycinanie kolejnego poddrzewa z niewłaściwymi kształtami (litery n)
+
+{{img/e2_10.png|e2_10.png}}
+
+== Przeglądarko-etykieciarka: wycinanie kolejnego poddrzewa z niewłaściwymi kształtami (litery n)
+
+{{img/e2_11.png|e2_11.png}}
+
+== Przeglądarko-etykieciarka: zaznaczenie do wycinania kolejnego poddrzewa z niewłaściwymi kształtami (litery n)
+
+{{img/e2_12.png|e2_12.png}}
+
+== Przeglądarko-etykieciarka: ostateczne drzewo kształtów zawierające tylko literę u
+
+{{img/e2_13.png|e2_13.png}}
+
