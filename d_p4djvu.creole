@@ -8,6 +8,9 @@
 
 [[Zrzuty ekranu|z_p4djvu]] z komentarzami
 
-Istnieje możliwość zdalnego użycia Poliqarp GUI do korpusów Poliqarp for DjVu: [[instrukcja|pgu]].
+Istnieje możliwość zdalnego użycia Poliqarp GUI do korpusów Poliqarp
+for DjVu. Instrukcja może być dostarczona zainteresowanym osobom na
+życzenie (korzystanie z tej możliwości wymaga od użytkownika
+dodatkowych uprawnień).
 
 Dokumentacja Poliqarp GUI z uwzględnieniem funkcji statystycznych: [[https://www.academia.edu/2756945/]]
