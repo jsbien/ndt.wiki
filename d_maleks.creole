@@ -1,6 +1,6 @@
-=== Przeglądarka materiałów leksykograficznych **maleks** ===
+=== Przeglądarka materiałów leksykograficznych "maleks" ===
 
 [[Zrzuty ekranu|z_maleks]] 
 
-[[doc/maleks.pdf|Podręcznik użytkownika]]
+[[Podręcznik użytkownika|doc/maleks.pdf]]
 
