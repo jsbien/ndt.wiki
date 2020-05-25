@@ -21,7 +21,7 @@ Dostępne wyniki - results available:
 * [[http://szukajwslownikach.uw.edu.pl/]] 
 == Publikacje i prezentacje (wybór) - papers and presentations (a selection) ==
 * [[Bień, Janusz S. (2012) Skanowane teksty jako korpusy. Prace Filologiczne, LXIII. pp. 25-36. ISSN 0138-0567|https://www.ceeol.com/search/article-detail?id=100302]]
-* [[http://dx.doi.org/10.1007/978-3-642-23160-5_1]]
+* [[Bień, Janusz S. (2011) Efficient search in hidden text of large DjVu documents. In: Advanced Language Technologies for Digital Libraries. Lecture Notes in Computer Science (Theoretical Computer Science and General Issues) (6699). Springer, pp. 1-14. ISBN 978-3-642-23159-9|http://dx.doi.org/10.1007/978-3-642-23160-5_1]]
 * [[Bień, Janusz S. (2010) Scanned texts as corpora - a case study. In: SLAVICORP. CORPORA OF SLAVIC LANGUAGES, 22-23 November 2010, University of Warsaw.|https://www.slideshare.net/jsbien/scanned-texts-as-corpora-a-case-study]] 
 * [[Bień, Janusz S. (2009) Facilitating access to digitalized dictionaries in DjVu format. Studia Kognitywne - Études Cognitives, 9. pp. 161-170. ISSN 1641-9758|https://www.ceeol.com/search/article-detail?id=140423]]
 * [[Bilińska, Joanna A. (2011) Describing Linde’s Dictionary of Polish for Digitalisation Purposes. In: Electronic lexicography in the 21st century: new applications for new users (eLex 2011). Trojina, Institute for Applied Slovene Studies, pp. 43-51. ISBN 978-961-92983-3-6|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]]
