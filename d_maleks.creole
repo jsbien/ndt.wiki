@@ -1,6 +1,6 @@
 === Przeglądarka materiałów leksykograficznych **maleks** ===
 
-[[z_maleks|Zrzuty ekranu]] 
+[[Zrzuty ekranu|z_maleks]] 
 
-[[https://bitbucket.org/jsbien/maleks_tekst/downloads/maleks.pdf|Podręcznik użytkownika]]
+[[doc/maleks.pdf|Podręcznik użytkownika]]
 
