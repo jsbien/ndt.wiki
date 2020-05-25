@@ -91,7 +91,7 @@ Dostępne wyniki - results available:
 = Ekstrakcja i etykietowanie kształtów znaków - shape extraction and labelling
 == Źródła - source
 * [[https://bitbucket.org/piotr_sikora/djvulibre-shape-tools]]
-* [[https://bitbucket.org/piotr_sikora/moredjvushapetools]]
+* [[https://github.com/jsbien/psikora-moredjvushapetools/]]
 == Dokumentacja - documentation ==
 * [[Dokumentacja - documentation|d_shapes]]
 = Programy pomocnicze - utilities
