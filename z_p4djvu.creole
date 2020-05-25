@@ -4,7 +4,7 @@
 
 2. Przykład kwerendy wyszukującej skrót z kropką --- //Słownik Lindego//, konkordancje graficzne ([[Bień, Janusz S. (2012)|https://www.ceeol.com/search/article-detail?id=100302]]):
 
-{img/new2.jpg|Skanowane teksty jako korpusy 2}}
+{{img/new2.jpg|Skanowane teksty jako korpusy 2}}
 
 3. Przykład kwerendy wykorzystującej "metaznak wykluczający" --- //Słownik Lindego//, konkordancje graficzne ([[Bień, Janusz S. (2012)|https://www.ceeol.com/search/article-detail?id=100302]]):
 
@@ -12,24 +12,24 @@
 
 4. Przykład kontekstu trafienia, liczne błędy OCR --- //Słownik Lindego// ([[Bień, Janusz S. (2012)|https://www.ceeol.com/search/article-detail?id=100302]]):
 
-{{img4/new4.jpg|Skanowane teksty jako korpusy 4}}
+{{img/new4.jpg|Skanowane teksty jako korpusy 4}}
 
 5. Przykład koniunkcji atrybutów, "ogranicznika" i "metaznaku kodowego" --- //Słownik polszczyzny XVI wieku// ([[Bień, Janusz S. (2012)|https://www.ceeol.com/search/article-detail?id=100302]]):
 
 {{img/5.jpg|Skanowane teksty jako korpusy 5}}
 
-6. Przykład prostej kwerendy --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/240/):
+6. Przykład prostej kwerendy --- //Słownik Lindego// ([[Bilińska, Joanna A. (2011)|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]]):
 
 {{img/04_browser.jpg| Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
 
-7. Przykład kwerendy ograniczonej do wskazanej sekcji dokumentu --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/240/):
+7. Przykład kwerendy ograniczonej do wskazanej sekcji dokumentu --- //Słownik Lindego// ([[Bilińska, Joanna A. (2011)|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]]):
 
 {{img/07_within.jpg| Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
 
-8. Przykład korpusu z informacjami o fontach --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/240/):
+8. Przykład korpusu z informacjami o fontach --- //Słownik Lindego// ([[Bilińska, Joanna A. (2011)|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]]):
 
 {{img/14_tagi.jpg| Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
 
-9. Przykład zastosowania wyrażenia regularnego do wartości atrybutu --- //Słownik Lindego// (http://bc.klf.uw.edu.pl/240/):
+9. Przykład zastosowania wyrażenia regularnego do wartości atrybutu --- //Słownik Lindego// ([[Bilińska, Joanna A. (2011)|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]]):
 
 {{img/15_font_size.jpg| Describing Linde’s Dictionary of Polish for Digitalisation Purposes}}
