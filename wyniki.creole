@@ -30,7 +30,7 @@ Dostępne wyniki - results available:
 * [[Dokumentacja - documentation|d_p4djvu]]
 * Dokumentacja techniczna - technical documentation
 ** [[English language technical documentation|https://bitbucket.org/jsbien/poliqarp-for-djvu-documentation-fork/downloads/Poliqarp4DjVu.pdf]]
-** [[https://bitbucket.org/r_moszczynski/poliqarp-for-djvu-documentation]]
+** [[The source of English language technical documentation|https://bitbucket.org/r_moszczynski/poliqarp-for-djvu-documentation]]
 ** [[Skrypt wspomagający tworzenie corpusów|https://bitbucket.org/mrudolf/generate-corpus]]
 == Demonstracja - a demo (Open Virtual Appliance)
 * [[https://clarin-pl.eu/dspace/handle/11321/468]]
