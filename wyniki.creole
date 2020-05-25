@@ -25,7 +25,7 @@ Dostępne wyniki - results available:
 * [[Bień, Janusz S. (2010) Scanned texts as corpora - a case study. In: SLAVICORP. CORPORA OF SLAVIC LANGUAGES, 22-23 November 2010, University of Warsaw.|https://www.slideshare.net/jsbien/scanned-texts-as-corpora-a-case-study]] 
 * [[Bień, Janusz S. (2009) Facilitating access to digitalized dictionaries in DjVu format. Studia Kognitywne - Études Cognitives, 9. pp. 161-170. ISSN 1641-9758|https://www.ceeol.com/search/article-detail?id=140423]]
 * [[Bilińska, Joanna A. (2011) Describing Linde’s Dictionary of Polish for Digitalisation Purposes. In: Electronic lexicography in the 21st century: new applications for new users (eLex 2011). Trojina, Institute for Applied Slovene Studies, pp. 43-51. ISBN 978-961-92983-3-6|http://www.trojina.si/elex2011/elex2011_proceedings.pdf]]
-* [[Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies -  Études Cognitives (14). pp. 75-84. ISSN 2080-7147|https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008]]
+* [[Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies -  Études Cognitives (14). pp. 75-84. ISSN 2080-7147|https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008|Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies | Études Cognitives (14). pp. 75-84. ISSN 2080-7147]]
 == Dokumentacja - documentation ==
 * [[Dokumentacja - documentation|d_p4djvu]]
 * Dokumentacja techniczna - technical documentation
@@ -41,23 +41,23 @@ Dostępne wyniki - results available:
 * [[Bień, Janusz S. (2014) The IMPACT project Polish Ground-Truth texts as a DjVu corpus. Cognitive Studies - Études Cognitives (14). pp. 75-84. ISSN 2080-7147|https://ispan.waw.pl/journals/index.php/cs-ec/article/view/cs.2014.008]]
 * [[Bilińska, Joanna A. (2012) Составление перечня сокращенных названий языков в рамках проекта дигитализации «Словаря польского языка» С.Б.Линде. In: Информационные технологии и письменное наследие. El'Manuscript-2012. IV научная конференция. Петрозаводский государственный университет, Ижевский государственный технический университет, Petrozawodsk, Iżewsk, pp. 34-43. ISBN 978-5-8021-1402-5|http://textualheritage.org/content/view/422/188/lang,russian]]
 == Dokumentacja - documentation ==
-* [[d_djview4p|Dokumentacja - documentation]]
+* [[Dokumentacja - documentation|d_djview4p]]
 == Demonstracja - a demo (Open Virtual Appliance) ==
 * [[https://clarin-pl.eu/dspace/handle/11321/468]]
 = DjView for shapes (przeglądarka kształtów znaków - a shape browser) =
 == Źródła, przykładowe pakiety (docelowo Debian i Ubuntu, instalator dla MS Windows) - source,sample packages ==
 * [[https://bitbucket.org/mrudolf/djview-shapes]] 
 == Dokumentacja - documentation ==
-* [[d_djv4s|Dokumentacja - documentation]]
+* [[Dokumentacja - documentation|d_djv4s]]
 == Demonstracja - a demo (Open Virtual Appliance) ==
-* [[https://clarin-pl.eu/dspace/handle/11321/469|Debian sid]] - djview4shapes 0.60
+* [[|Debian sid (wheezy)|https://clarin-pl.eu/dspace/handle/11321/469]] - djview4shapes 0.60
 = Przeglądarka materiałów leksykograficznych - a lexicographical browser =
 == Źródła - source ==
 * [[https://bitbucket.org/tomek87/maleks]]
 == Publikacje - publications ==
 * [[Bień, Janusz S. (2013) Dygitalizacja kartotek słownikowych. Prace Filologiczne, LXIV. pp. 25-34. ISSN 0138-0567|https://www.ceeol.com/search/article-detail?id=4783]]
 == Dokumentacja - documentation ==
-* [[d_maleks|Dokumentacja - documentation]]
+* [[Dokumentacja - documentation|d_maleks]]
 == Demonstracja - a demo (Open Virtual Appliance) ==
 * [[https://clarin-pl.eu/dspace/handle/11321/475]]
 = Konwertery - converters =
@@ -65,12 +65,12 @@ Dostępne wyniki - results available:
 === Źródła i dokumentacja - source and documentation ===
 * [[pdf2djvu|pdf2djvu]]
 === Demonstracja - a demo (Open Virtual Appliance) ===
-* [[https://clarin-pl.eu/dspace/handle/11321/469|Debian sid]] - pdf2djvu 0.7.12
+* [[Debian sid(whhezy)|https://clarin-pl.eu/dspace/handle/11321/469]] - pdf2djvu 0.7.12
 == didjvu ==
 === Źródła i dokumentacja - source and documentation ===
-* [[http://jwilk.net/software/didjvu|didjvu]]
+* [[didjvu|http://jwilk.net/software/didjvu]]
 ===  Demonstracja - a demo (Open Virtual Appliance) ===
-* [[https://clarin-pl.eu/dspace/handle/11321/469/|Debian sid]] - didjvu 0.2.3
+* [[Debian sid|https://clarin-pl.eu/dspace/handle/11321/469/]] - didjvu 0.2.3
 == PDF/A Utilities ==
 === Źródła i dokumentacja - source and documentation ===
 * [[pdfa2hocr (PDF/A Utilities)|pdfautil]]
