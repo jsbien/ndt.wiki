@@ -4,7 +4,7 @@
 
 * GNU/Linux: 
   
-  Jest dostępny pakiet dla aktualnej stabilnej dystrybucji Debiana:
+  Jest dostępny pakiet dla aktualnej stabilnej dystrybucji Debiana oraz program dla MS Windows:
   [[djview4poliqarp|https://bitbucket.org/mrudolf/djview-poliqarp/downloads/]].
 
 Kompilacja ze źródeł: po zainstalowaniu zależności należy wykonać komendę 
@@ -21,8 +21,9 @@ dpkg-buildpackage -b -rfakeroot
 Podręcznik podstawowych funkcji:
 A user manual covering only the basic function (in Polish):
 
-[[doc/djview4poliqarp_pl.pdf]]
+[[Wersja 2.0 z 24.03.2018|doc/djview4poliqarp_pl.pdf]]
 
 Najnowsze funkcje:
 The most recent features:
-[[Janusz S. Bień (2018):Elektroniczne indeksy leksykograficzne i djview4poliqarp|https://www.slideshare.net/jsbien/jsb-i-linde181001ipi-117452985]]
+
+[[Janusz S. Bień (2018): Elektroniczne indeksy leksykograficzne i djview4poliqarp|https://www.slideshare.net/jsbien/jsb-i-linde181001ipi-117452985]]
